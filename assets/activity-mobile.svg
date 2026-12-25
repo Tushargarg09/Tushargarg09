@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="260" viewBox="0 0 380 260" role="img" aria-labelledby="title">
+  <title id="title">16 public repositories. 110 contributions from January 2023 through Dec 2026.</title>
+  <defs>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#fafafa" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fafafa" stop-opacity=".01"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="15" fill="#101113"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#c6c7c9" font-size="14">
+    <text x="24" y="50" font-size="36" font-weight="bold" fill="#fafafa">16</text>
+    <text x="24" y="74" font-size="16">Public repositories</text>
+    <text x="214" y="50" font-size="36" font-weight="bold" fill="#fafafa">110</text>
+    <text x="214" y="74" font-size="16">Contributions</text>
+    <path d="M24 93H356" stroke="#353639"/>
+    <text x="24" y="123" fill="#fafafa">Cumulative contributions</text>
+    <text x="356" y="123" text-anchor="end">Dec 2026</text>
+    <path d="M24 142V216" stroke="#323337"/>
+    <text x="24" y="242">2023</text>
+    <path d="M107 142V216" stroke="#323337"/>
+    <text x="107" y="242">2024</text>
+    <path d="M190 142V216" stroke="#323337"/>
+    <text x="190" y="242">2025</text>
+    <path d="M273 142V216" stroke="#323337"/>
+    <text x="273" y="242">2026</text>
+    <path d="M24 216H356" stroke="#45464a"/>
+    <path d="M24 216H52L59 215H155L162 187H162L169 182H176L183 181H218L225 174H225L232 164H232L238 154H238L245 147H349L356 142H356V216Z" fill="url(#area)"/>
+    <path d="M24 216H52L59 215H155L162 187H162L169 182H176L183 181H218L225 174H225L232 164H232L238 154H238L245 147H349L356 142H356" fill="none" stroke="#e8e8e8" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="356" cy="142" r="5" fill="#ff723e"/>
+  </g>
+</svg>
