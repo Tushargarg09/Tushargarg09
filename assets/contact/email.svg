@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="60" viewBox="0 0 220 60" role="img" aria-labelledby="title">
+<title id="title">Email</title>
+<defs>
+<clipPath id="frame"><rect x="0" y="0" width="220" height="60" rx="15" fill="white" /></clipPath>
+<linearGradient id="button" x2=".2" y2="1"><stop offset="0" stop-color="#262729"/><stop offset="1" stop-color="#141517"/></linearGradient>
+</defs>
+
+<g font-family="'Segoe UI', Arial, sans-serif" clip-path="url(#frame)">
+
+    <rect x="1" y="1" width="218" height="58" rx="12" fill="url(#button)" stroke="#424347"/>
+    <g transform="translate(20 18)"><rect x="1.5" y="4" width="21" height="16" rx="3" fill="none" stroke="#faf9f6" stroke-width="1.8"/><path d="M3 6l9 7 9-7" fill="none" stroke="#faf9f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></g>
+    <text x="57" y="37" font-size="21" fill="#faf9f6" font-weight="600">Email</text>
+    <path d="M181 37l14-14M181 23h14v14" fill="none" stroke="#ff713e" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

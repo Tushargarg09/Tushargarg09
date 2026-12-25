@@ -74,51 +74,51 @@ export function render({ repositories, months }, compact = false) {
   const last = new Date(Date.UTC(startYear, months.length - 1, 1))
   const stamp = last.toLocaleString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' })
   const width = compact ? 380 : 860
-  const height = compact ? 260 : 200
-  const left = compact ? 24 : 290
-  const right = width - (compact ? 24 : 36)
-  const top = compact ? 142 : 62
+  const height = compact ? 274 : 220
+  const left = compact ? 24 : 288
+  const right = width - (compact ? 24 : 32)
+  const top = compact ? 153 : 70
   const bottom = height - 44
-  const x = i => Math.round(left + (right - left) * i / months.length)
-  const y = count => Math.round(bottom - (bottom - top) * count / Math.max(1, total))
-  let count = 0
-  let path = `M${left} ${bottom}`
-  const ticks = []
-  for (let i = 0; i < months.length; i++) {
-    if (i % 12 === 0 && (i === 0 || x(i) < right - 38) &&
-        (i / 12) % Math.ceil(months.length / 60) === 0) {
-      ticks.push(`<path d="M${x(i)} ${top}V${bottom}" stroke="#323337"/>
-    <text x="${x(i)}" y="${bottom + 26}">${startYear + i / 12}</text>`)
-    }
-    if (months[i]) {
-      count += months[i]
-      path += `H${x(i)}L${x(i + 1)} ${y(count)}`
-    }
-  }
-  path += `H${right}`
-  const stat = (x, y, value, label) => `<text x="${x}" y="${y}" font-size="36" font-weight="bold" fill="#fafafa">${value.toLocaleString('en-US')}</text>
-    <text x="${x}" y="${y + 24}" font-size="16">${label}</text>`
+  const step = (right - left) / months.length
+  const barWidth = Math.max(1, Math.floor(step * .67))
+  let running = 0
+  const bars = months.map((count, i) => {
+    running += count
+    const barHeight = Math.round((bottom - top) * running / Math.max(1,total))
+    const x = Math.round(left + step * i + (step - barWidth) / 2)
+    const fill = i === months.length - 1 ? '#ff743e' : 'url(#bar)'
+    const tick = i % (12 * Math.ceil(months.length / 60)) === 0 && x < right-38
+      ? `<text x="${x}" y="${bottom + 26}">${startYear + i/12}</text>` : ''
+    const bar = barHeight > 0
+      ? `<rect x="${x}" y="${bottom-barHeight}" width="${barWidth}" height="${barHeight}" rx="2" fill="${fill}"/>` : ''
+    return tick + bar
+  }).filter(Boolean).join('\n    ')
+  const stat = (x, y, value, label, icon) => `<g transform="translate(${x} ${y})">
+      <path d="${icon}" stroke="#ff7e4c" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="36" y="3" font-size="36" font-weight="bold" fill="#fafafa">${value.toLocaleString('en-US')}</text>
+      <text y="29" font-size="16">${label}</text>
+    </g>`
+  const repo = 'M2 0V-19Q2-22 5-22H20V-1H5C1-1 1-6 5-6H20M9-22V-12L12-15 15-12V-22'
+  const commits = 'M0-11H6M18-11H24M6-11a6 6 0 1 0 12 0 6 6 0 1 0-12 0'
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title">
   <title id="title">${repositories} public repositories. ${total} contributions from January ${startYear} through ${stamp}.</title>
   <defs>
-    <linearGradient id="area" x2="0" y2="1">
-      <stop stop-color="#fafafa" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#fafafa" stop-opacity=".01"/>
+    <linearGradient id="bar" x2="0" y2="1">
+      <stop stop-color="#f6f6f5"/>
+      <stop offset="1" stop-color="#656669"/>
     </linearGradient>
   </defs>
-  <rect width="100%" height="100%" rx="15" fill="#101113"/>
-  <g font-family="Arial, Helvetica, sans-serif" fill="#c6c7c9" font-size="${compact ? 14 : 16}">
-    ${stat(compact ? 24 : 36, compact ? 50 : 55, repositories, 'Public repositories')}
-    ${stat(compact ? 214 : 36, compact ? 50 : 140, total, 'Contributions')}
-    <path d="${compact ? 'M24 93H356' : 'M242 32V168'}" stroke="#353639"/>
-    <text x="${left}" y="${top - 19}" fill="#fafafa">Cumulative contributions</text>
-    <text x="${right}" y="${top - 19}" text-anchor="end">${stamp}</text>
-    ${ticks.join('\n    ')}
-    <path d="M${left} ${bottom}H${right}" stroke="#45464a"/>
-    <path d="${path}V${bottom}Z" fill="url(#area)"/>
-    <path d="${path}" fill="none" stroke="#e8e8e8" stroke-width="2.5" stroke-linejoin="round"/>
-    <circle cx="${right}" cy="${y(total)}" r="5" fill="#ff723e"/>
+  <rect x="1" y="1" width="${width-2}" height="${height-2}" rx="16" fill="#141517" stroke="#333437"/>
+  <g font-family="'Segoe UI', Arial, sans-serif" fill="#c6c7c9" font-size="${compact ? 14 : 16}">
+    ${stat(compact ? 24 : 36, compact ? 47 : 57, repositories, 'Public repositories', repo)}
+    ${stat(compact ? 207 : 36, compact ? 47 : 151, total, 'Contributions', commits)}
+    <path d="${compact ? 'M24 98H356' : 'M244 29V191'}" stroke="#393a3d"/>
+    <text x="${left}" y="${top-21}" font-weight="600" font-size="${compact?16:19}" fill="#fafafa">Cumulative contributions</text>
+    <text x="${right}" y="${top-21}" text-anchor="end" fill="#ff8b5d" font-family="Consolas, monospace">${stamp}</text>
+    <path d="M${left} ${top}H${right}M${left} ${(bottom+top)/2}H${right}" stroke="#38393a" stroke-dasharray="3 5"/>
+    <path d="M${left} ${bottom}H${right}" stroke="#55565a"/>
+    ${bars}
   </g>
 </svg>\n`
 }

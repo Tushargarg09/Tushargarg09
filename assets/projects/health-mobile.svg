@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="292" viewBox="0 0 420 292" role="img" aria-labelledby="title">
+<title id="title">Health Assistant · Document search</title>
+<defs>
+<clipPath id="frame"><rect x="0" y="0" width="420" height="292" rx="18" fill="white" /></clipPath>
+<filter id="shadow" x="-50%" width="210%" y="-50%" height="230%">
+  <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".35"/>
+</filter><linearGradient id="base" x2="1" y2=".1"><stop offset="0" stop-color="#101112"/><stop offset="1" stop-color="#1a1b1c"/></linearGradient>
+<linearGradient id="paper" x2=".2" y2="1"><stop offset="0" stop-color="#fffefa"/><stop offset="1" stop-color="#dedcd8"/></linearGradient>
+<linearGradient id="browser" x2=".2" y2="1"><stop offset="0" stop-color="#35363a"/><stop offset="0.5" stop-color="#17181b"/><stop offset="1" stop-color="#0f1013"/></linearGradient>
+<linearGradient id="metal" x2="1" y2=".6"><stop offset="0" stop-color="#ecece8"/><stop offset="0.25" stop-color="#76777a"/><stop offset="0.5" stop-color="#222327"/><stop offset="0.75" stop-color="#828388"/><stop offset="1" stop-color="#d6d6d2"/></linearGradient>
+<linearGradient id="handle" x2="1" y2="0"><stop offset="0" stop-color="#161618"/><stop offset="0.3333333333333333" stop-color="#4a4b4e"/><stop offset="0.6666666666666666" stop-color="#161617"/><stop offset="1" stop-color="#0e0e0f"/></linearGradient>
+<pattern id="dots" x="5" y="5" width="17" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.1" fill="#38393a"/>
+    </pattern>
+<clipPath id="picture"><rect x="0" y="0" width="420" height="157" rx="0" fill="#faf9f6" /></clipPath>
+</defs>
+<style>@media (prefers-reduced-motion: no-preference) {.lens {animation: search 12s ease-in-out infinite} @keyframes search {0%, 18%, 58%, 100% {transform:translate(0,0)} 34%,42% {transform:translate(-34px,4px)}}}</style>
+<g font-family="'Segoe UI', Arial, sans-serif" clip-path="url(#frame)">
+
+    <rect x="0" y="0" width="420" height="292" rx="18" fill="url(#base)" />
+    <g clip-path="url(#picture)">
+      <rect x="0" y="0" width="420" height="292" rx="0" fill="url(#dots)" />
+      <g transform="translate(78 -1) scale(.72)">
+  <g transform="translate(99 37) rotate(-18 78 80)" filter="url(#shadow)">
+    <rect x="0" y="0" width="156" height="192" rx="10" fill="#8b8c8d" />
+    <rect x="10" y="15" width="85" height="6" rx="3" fill="#696a6e" />
+    <rect x="18" y="37" width="94" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="47" width="111" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="57" width="101" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="67" width="89" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="77" width="114" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="87" width="102" height="4" rx="2" fill="#c6c6c5" />
+  </g>
+  <g transform="translate(135 20) rotate(9 85 85)" filter="url(#shadow)">
+    <rect x="0" y="0" width="164" height="210" rx="10" fill="#c6c6c3" />
+    <rect x="18" y="24" width="127" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="34" width="117" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="44" width="111" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="54" width="101" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="64" width="89" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="74" width="114" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="84" width="102" height="4" rx="2" fill="#c6c6c5" />
+  </g>
+  <g transform="translate(109 21) rotate(-5 80 100)" filter="url(#shadow)">
+    <path d="M10 0H132L166 34V216H0V10Q0 0 10 0" fill="url(#paper)"/>
+    <path d="M132 0V25Q132 34 141 34H166" fill="#c7c7c5"/>
+    <path d="M18 26H25L30 16L36 34L42 20L46 26H55" stroke="#ee5729" fill="none" stroke-width="2.8" stroke-linejoin="round"/>
+    <rect x="65" y="20" width="54" height="4" rx="2" fill="#343437" /><rect x="65" y="29" width="39" height="3" rx="1.5" fill="#a7a8a9" />
+    <path d="M18 46H144" fill="none" stroke="#dededd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="18" y="59" width="110" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="69" width="128" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="79" width="88" height="4" rx="2" fill="#c6c6c5" />
+    <rect x="16" y="96" width="129" height="16" rx="3" fill="#ffccb5" /><rect x="20" y="102" width="110" height="4" rx="2" fill="#e95621" />
+    <rect x="18" y="126" width="120" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="136" width="97" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="146" width="115" height="4" rx="2" fill="#c6c6c5" /><rect x="18" y="156" width="89" height="4" rx="2" fill="#c6c6c5" />
+    <rect x="18" y="192" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="28" y="185" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="38" y="178" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="48" y="188" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="58" y="181" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="68" y="191" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="78" y="184" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="88" y="177" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="98" y="187" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="108" y="180" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="118" y="190" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="128" y="183" width="7" height="38" rx="1" fill="#bababc" />
+<rect x="138" y="176" width="7" height="38" rx="1" fill="#bababc" />
+  </g>
+  <g class="lens">
+    <g transform="translate(240 118) rotate(-10)" filter="url(#shadow)">
+      <g transform="rotate(-39)">
+        <rect x="-8" y="40" width="16" height="35" rx="4" fill="url(#metal)" />
+        <rect x="-12" y="62" width="24" height="89" rx="11" fill="url(#handle)" stroke="#101012" stroke-width="2"/>
+        <rect x="-12" y="68" width="24" height="6" rx="1" fill="#ff713e" />
+      </g>
+      <circle cx="0" cy="0" r="57" fill="#1b1c1d"/><circle cx="0" cy="-2" r="56" fill="url(#metal)"/><circle cx="0" cy="-2" r="51" fill="#252527"/>
+      <circle cx="0" cy="-2" r="46" fill="#faf8f3"/>
+      <rect x="-32" y="-29" width="55" height="5" rx="2.5" fill="#cac8c5" /><rect x="-38" y="-17" width="77" height="5" rx="2.5" fill="#cac8c5" />
+      <rect x="-44" y="-6" width="88" height="21" rx="4" fill="#ffcab0" /><rect x="-38" y="1" width="76" height="7" rx="3.5" fill="#eb5021" />
+      <rect x="-35" y="22" width="60" height="5" rx="2.5" fill="#cac8c5" />
+      <path d="M-38-21Q-25-45 2-43" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+  </g></g>
+    </g>
+    <path d="M0 157H420" fill="none" stroke="#3c3c3e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(23 185)">
+      <path d="M0-5H24" fill="none" stroke="#ff8859" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="36" y="0" font-size="13" fill="#ff8859" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1.8" font-weight="bold">DOCUMENT SEARCH</text>
+      <text x="-1" y="42" font-size="32" fill="#faf9f6" font-weight="700" letter-spacing="-1.25">Health Assistant</text>
+      <text x="0" y="78" font-size="14.2" fill="#c9cacc" xml:space="preserve">Python  ·  LangChain  ·  FAISS  ·  Gemini</text>
+    </g>
+    <rect x="0.75" y="0.75" width="418.5" height="290.5" rx="17" fill="none" stroke="#333437" stroke-width="1.5"/>
+</g>
+</svg>

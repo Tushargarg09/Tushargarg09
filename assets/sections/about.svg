@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+<title id="title">about</title>
+<defs>
+<clipPath id="frame"><rect x="0" y="0" width="24" height="24" rx="6" fill="white" /></clipPath>
+
+</defs>
+
+<g font-family="'Segoe UI', Arial, sans-serif" clip-path="url(#frame)">
+<path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9ZM3.5 21c0-4 3.7-6 8.5-6s8.5 2 8.5 6" fill="none" stroke="#f46a33" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

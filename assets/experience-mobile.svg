@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="337" viewBox="0 0 420 337" role="img" aria-labelledby="title">
+<title id="title">Education and experience</title>
+<defs>
+<clipPath id="frame"><rect x="0" y="0" width="420" height="337" rx="18" fill="white" /></clipPath>
+
+</defs>
+
+<g font-family="'Segoe UI', Arial, sans-serif" clip-path="url(#frame)">
+<rect x="0" y="0" width="420" height="337" rx="17" fill="#141517" /><rect x="1" y="1" width="418" height="335" rx="16" fill="none" stroke="#313236"/><path d="M32 41V254" fill="none" stroke="#525457" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="32" cy="40" r="13" fill="#252629"/><circle cx="32" cy="40" r="8" fill="#141517"/><circle cx="32" cy="40" r="5" fill="#bbbcbf"/>
+        <text x="60" y="30" font-size="12.5" fill="#c4c5c7" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1.2">2022 – 2026</text>
+        <text x="60" y="55" font-size="20" fill="#faf9f6" font-weight="700" letter-spacing="-.4">Manipal University Jaipur</text>
+        <text x="60" y="76" font-size="16" fill="#d9d9da" >B.Tech in Computer Science</text>
+        <text x="60" y="97" font-size="15" fill="#a8a9ac" >Dean’s List · 6 semesters</text>
+
+        <circle cx="32" cy="145" r="13" fill="#252629"/><circle cx="32" cy="145" r="8" fill="#141517"/><circle cx="32" cy="145" r="5" fill="#bbbcbf"/>
+        <text x="60" y="135" font-size="12.5" fill="#c4c5c7" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1.2">MAY – JUL 2025</text>
+        <text x="60" y="160" font-size="20" fill="#faf9f6" font-weight="700" letter-spacing="-.4">Celebal Technologies</text>
+        <text x="60" y="181" font-size="16" fill="#d9d9da" >Student Intern</text>
+        <text x="60" y="202" font-size="15" fill="#a8a9ac" >React · REST APIs</text>
+
+        <circle cx="32" cy="250" r="13" fill="#683d2e"/><circle cx="32" cy="250" r="8" fill="#141517"/><circle cx="32" cy="250" r="5" fill="#ff713e"/>
+        <text x="60" y="240" font-size="12.5" fill="#ff895d" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="1.2">JAN 2026 – PRESENT</text>
+        <text x="60" y="265" font-size="20" fill="#faf9f6" font-weight="700" letter-spacing="-.4">Nagarro</text>
+        <text x="60" y="286" font-size="16" fill="#d9d9da" >Associate Engineer</text>
+        <text x="60" y="307" font-size="15" fill="#a8a9ac" >C# · .NET · Oracle</text>
+</g>
+</svg>
